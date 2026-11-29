@@ -1,6 +1,58 @@
 [
   {
     "id": 1,
+    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+    "url": "https://www.qbitai.com/2026/11/513767.html",
+    "source": "量子位",
+    "summary": "辍学并加入AI实验室",
+    "tldr": "辍学并加入AI实验室",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "5 小时前"
+  },
+  {
+    "id": 2,
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "url": "https://www.qbitai.com/2026/11/513753.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "5 小时前"
+  },
+  {
+    "id": 3,
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "url": "https://www.qbitai.com/2026/11/513721.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "13 小时前"
+  },
+  {
+    "id": 4,
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "url": "https://www.qbitai.com/2026/11/513695.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "13 小时前"
+  },
+  {
+    "id": 5,
     "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL&#8217;26",
     "url": "https://www.qbitai.com/2026/11/513642.html",
     "source": "量子位",
@@ -9,11 +61,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "1 小时前"
+    "heat": 90,
+    "time": "15 小时前"
   },
   {
-    "id": 2,
+    "id": 6,
     "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
     "url": "https://www.qbitai.com/2026/11/513627.html",
     "source": "量子位",
@@ -22,11 +74,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "1 小时前"
+    "heat": 88,
+    "time": "15 小时前"
   },
   {
-    "id": 3,
+    "id": 7,
     "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
     "url": "https://www.qbitai.com/2026/11/513611.html",
     "source": "量子位",
@@ -35,11 +87,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 94,
-    "time": "2 小时前"
+    "heat": 86,
+    "time": "16 小时前"
   },
   {
-    "id": 4,
+    "id": 8,
     "title": "200亿美元…史上最贵AI自媒体",
     "url": "https://www.qbitai.com/2026/11/513577.html",
     "source": "量子位",
@@ -50,73 +102,17 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "15 小时前"
+    "heat": 84,
+    "time": "1 天前"
   },
   {
-    "id": 5,
+    "id": 9,
     "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
     "url": "https://www.qbitai.com/2026/11/513555.html",
     "source": "量子位",
     "summary": "这两天转投Gemini的有福了！",
     "tldr": "这两天转投Gemini的有福了！",
     "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "15 小时前"
-  },
-  {
-    "id": 6,
-    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-    "url": "https://www.qbitai.com/2026/11/513535.html",
-    "source": "量子位",
-    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-    "tldr": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-    "keyPoints": [
-      "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
-    ],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 88,
-    "time": "15 小时前"
-  },
-  {
-    "id": 7,
-    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-    "url": "https://www.qbitai.com/2026/11/513507.html",
-    "source": "量子位",
-    "summary": "这还只是热身",
-    "tldr": "这还只是热身",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 86,
-    "time": "17 小时前"
-  },
-  {
-    "id": 8,
-    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-    "url": "https://www.qbitai.com/2026/11/513463.html",
-    "source": "量子位",
-    "summary": "为了证明黎曼猜想，他已经准备了十几年",
-    "tldr": "为了证明黎曼猜想，他已经准备了十几年",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 84,
-    "time": "17 小时前"
-  },
-  {
-    "id": 9,
-    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-    "url": "https://www.qbitai.com/2026/11/513428.html",
-    "source": "量子位",
-    "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-    "tldr": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-    "keyPoints": [
-      "这种大模型现做的即时交互工具，能不能来一波知识付费？"
-    ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 82,
