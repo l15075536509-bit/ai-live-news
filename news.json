@@ -1,6 +1,62 @@
 [
   {
     "id": 1,
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "url": "https://www.qbitai.com/2026/12/514545.html",
+    "source": "量子位",
+    "summary": "AI数据行业的游戏规则变了",
+    "tldr": "AI数据行业的游戏规则变了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "7 小时前"
+  },
+  {
+    "id": 2,
+    "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "url": "https://www.qbitai.com/2026/12/514522.html",
+    "source": "量子位",
+    "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+    "tldr": "人类不在，AI先替老马小播（ber）一会儿～",
+    "keyPoints": [
+      "人类不在，AI先替老马小播（ber）一会儿～"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "1 天前"
+  },
+  {
+    "id": 3,
+    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+    "url": "https://www.qbitai.com/2026/12/514512.html",
+    "source": "量子位",
+    "summary": "一次性看懂中国人工智能的全貌",
+    "tldr": "一次性看懂中国人工智能的全貌",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "1 天前"
+  },
+  {
+    "id": 4,
+    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+    "url": "https://www.qbitai.com/2026/12/514476.html",
+    "source": "量子位",
+    "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+    "tldr": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.",
+    "keyPoints": [
+      "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1."
+    ],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 92,
+    "time": "1 天前"
+  },
+  {
+    "id": 5,
     "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
     "url": "https://www.qbitai.com/2026/12/514404.html",
     "source": "量子位",
@@ -9,11 +65,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 98,
-    "time": "3 小时前"
+    "heat": 90,
+    "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 6,
     "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
     "url": "https://www.qbitai.com/2026/12/514400.html",
     "source": "量子位",
@@ -24,78 +80,7 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "4 小时前"
-  },
-  {
-    "id": 3,
-    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-    "url": "https://www.qbitai.com/2026/12/514391.html",
-    "source": "量子位",
-    "summary": "12月9日，锁定MEET2027智能未来大会",
-    "tldr": "12月9日，锁定MEET2027智能未来大会",
-    "keyPoints": [
-      "12月9日，锁定MEET2027智能未来大会"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 94,
-    "time": "7 小时前"
-  },
-  {
-    "id": 4,
-    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-    "url": "https://www.qbitai.com/2026/12/514331.html",
-    "source": "量子位",
-    "summary": "明年要把72颗Rubin送进太空",
-    "tldr": "明年要把72颗Rubin送进太空",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 92,
-    "time": "10 小时前"
-  },
-  {
-    "id": 5,
-    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-    "url": "https://www.qbitai.com/2026/12/514272.html",
-    "source": "量子位",
-    "summary": "技术红利正在向建模之外的制作链条扩散。",
-    "tldr": "技术红利正在向建模之外的制作链条扩散。",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "20 小时前"
-  },
-  {
-    "id": 6,
-    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-    "url": "https://www.qbitai.com/2026/12/514239.html",
-    "source": "量子位",
-    "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-    "tldr": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-    "keyPoints": [
-      "车上做决定和车下改模型，可以沿着同一条记录往回查"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
     "heat": 88,
-    "time": "23 小时前"
-  },
-  {
-    "id": 7,
-    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-    "url": "https://www.qbitai.com/2026/12/514133.html",
-    "source": "量子位",
-    "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-    "tldr": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-    "keyPoints": [
-      "梗图、论文、CAD工程图全能重绘，还能拆开改"
-    ],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 86,
     "time": "1 天前"
   }
 ]
