@@ -1,82 +1,84 @@
 [
   {
     "id": 1,
-    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-    "url": "https://www.qbitai.com/2026/12/515018.html",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "url": "https://www.qbitai.com/2026/12/515552.html",
     "source": "量子位",
-    "summary": "",
-    "tldr": "",
+    "summary": "循环放进编码器，真的更有用吗？",
+    "tldr": "循环放进编码器，真的更有用吗？",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 98,
-    "time": "23 小时前"
+    "time": "10 小时前"
   },
   {
     "id": 2,
-    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-    "url": "https://www.qbitai.com/2026/12/514978.html",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
     "source": "量子位",
-    "summary": "全组共用一个AI同事，超丝滑！",
-    "tldr": "全组共用一个AI同事，超丝滑！",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 96,
-    "time": "23 小时前"
-  },
-  {
-    "id": 3,
-    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-    "url": "https://www.qbitai.com/2026/12/514926.html",
-    "source": "量子位",
-    "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-    "tldr": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+    "summary": "Anthropic公开历代Claude训练底牌",
+    "tldr": "Anthropic公开历代Claude训练底牌",
     "keyPoints": [
-      "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图"
+      "Anthropic公开历代Claude训练底牌"
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
+    "heat": 96,
+    "time": "10 小时前"
+  },
+  {
+    "id": 3,
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "url": "https://www.qbitai.com/2026/12/515519.html",
+    "source": "量子位",
+    "summary": "1999年，Agent就得有记忆了",
+    "tldr": "1999年，Agent就得有记忆了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
     "heat": 94,
-    "time": "1 天前"
+    "time": "10 小时前"
   },
   {
     "id": 4,
-    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-    "url": "https://www.qbitai.com/2026/12/514888.html",
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "url": "https://www.qbitai.com/2026/12/515507.html",
     "source": "量子位",
-    "summary": "让认知与“感知行动”高效协作",
-    "tldr": "让认知与“感知行动”高效协作",
+    "summary": "两条技术路线，寻找四维空间的反例",
+    "tldr": "两条技术路线，寻找四维空间的反例",
     "keyPoints": [],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
     "heat": 92,
-    "time": "1 天前"
+    "time": "10 小时前"
   },
   {
     "id": 5,
-    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-    "url": "https://www.qbitai.com/2026/12/514860.html",
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "url": "https://www.qbitai.com/2026/12/515393.html",
     "source": "量子位",
-    "summary": "",
-    "tldr": "",
-    "keyPoints": [],
+    "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+    "tldr": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+    "keyPoints": [
+      "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。"
+    ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 90,
-    "time": "1 天前"
+    "time": "14 小时前"
   },
   {
     "id": 6,
-    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-    "url": "https://www.qbitai.com/2026/12/514845.html",
+    "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+    "url": "https://www.qbitai.com/2026/12/515109.html",
     "source": "量子位",
-    "summary": "奇点真的存在",
-    "tldr": "奇点真的存在",
+    "summary": "AI解题就像直接抄答案",
+    "tldr": "AI解题就像直接抄答案",
     "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
     "heat": 88,
-    "time": "1 天前"
+    "time": "17 小时前"
   }
 ]
