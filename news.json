@@ -1,84 +1,58 @@
 [
   {
     "id": 1,
-    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-    "url": "https://www.qbitai.com/2026/12/515849.html",
+    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+    "url": "https://www.qbitai.com/2026/12/516032.html",
     "source": "量子位",
-    "summary": "20万用户验证、覆盖29省招录库",
-    "tldr": "20万用户验证、覆盖29省招录库",
+    "summary": "站到人与AI第一次交换意图的入口",
+    "tldr": "站到人与AI第一次交换意图的入口",
     "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
     "heat": 98,
-    "time": "15 小时前"
+    "time": "7 小时前"
   },
   {
     "id": 2,
-    "title": "评测，正在成为端侧AI的“最后一公里”",
-    "url": "https://www.qbitai.com/2026/12/515814.html",
+    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+    "url": "https://www.qbitai.com/2026/12/515954.html",
     "source": "量子位",
-    "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-    "tldr": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-    "keyPoints": [
-      "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能"
-    ],
-    "worthReading": "本文聚焦论文研究方向，与 AI 行业趋势相关。",
-    "category": "论文研究",
+    "summary": "87美元搓出复杂3D大作",
+    "tldr": "87美元搓出复杂3D大作",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
     "heat": 96,
     "time": "17 小时前"
   },
   {
     "id": 3,
-    "title": "就在周三！MEET2027就要来了！",
-    "url": "https://www.qbitai.com/2026/12/515731.html",
+    "title": "当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？",
+    "url": "https://www.qbitai.com/2026/12/515936.html",
     "source": "量子位",
-    "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-    "tldr": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+    "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+    "tldr": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
     "keyPoints": [
-      "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！"
+      "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 94,
-    "time": "17 小时前"
+    "time": "20 小时前"
   },
   {
     "id": 4,
-    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-    "url": "https://www.qbitai.com/2026/12/515753.html",
+    "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+    "url": "https://www.qbitai.com/2026/12/515914.html",
     "source": "量子位",
-    "summary": "还有福利可以领取",
-    "tldr": "还有福利可以领取",
-    "keyPoints": [],
+    "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+    "tldr": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+    "keyPoints": [
+      "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
+    ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
     "heat": 92,
-    "time": "18 小时前"
-  },
-  {
-    "id": 5,
-    "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-    "url": "https://www.qbitai.com/2026/12/515687.html",
-    "source": "量子位",
-    "summary": "奥特曼：我根本没派活",
-    "tldr": "奥特曼：我根本没派活",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "19 小时前"
-  },
-  {
-    "id": 6,
-    "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-    "url": "https://www.qbitai.com/2026/12/515669.html",
-    "source": "量子位",
-    "summary": "模型、数据、训练框架都开源了",
-    "tldr": "模型、数据、训练框架都开源了",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 88,
     "time": "20 小时前"
   }
 ]
