@@ -1,6 +1,48 @@
 [
   {
     "id": 1,
+    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+    "url": "https://www.qbitai.com/2026/12/516225.html",
+    "source": "量子位",
+    "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+    "tldr": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+    "keyPoints": [
+      "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。",
+      "这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "10 小时前"
+  },
+  {
+    "id": 2,
+    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+    "url": "https://www.qbitai.com/2026/12/516214.html",
+    "source": "量子位",
+    "summary": "白菜价满血MiniMax H3",
+    "tldr": "白菜价满血MiniMax H3",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "11 小时前"
+  },
+  {
+    "id": 3,
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516191.html",
+    "source": "量子位",
+    "summary": "技术闭环始终取决于核心业务场景。",
+    "tldr": "技术闭环始终取决于核心业务场景。",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "16 小时前"
+  },
+  {
+    "id": 4,
     "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
     "url": "https://www.qbitai.com/2026/12/516148.html",
     "source": "量子位",
@@ -9,11 +51,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 98,
-    "time": "1 小时前"
+    "heat": 92,
+    "time": "17 小时前"
   },
   {
-    "id": 2,
+    "id": 5,
     "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
     "url": "https://www.qbitai.com/2026/12/516144.html",
     "source": "量子位",
@@ -24,11 +66,11 @@
     ],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 96,
-    "time": "1 小时前"
+    "heat": 90,
+    "time": "17 小时前"
   },
   {
-    "id": 3,
+    "id": 6,
     "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
     "url": "https://www.qbitai.com/2026/12/516116.html",
     "source": "量子位",
@@ -39,11 +81,11 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 94,
-    "time": "1 小时前"
+    "heat": 88,
+    "time": "18 小时前"
   },
   {
-    "id": 4,
+    "id": 7,
     "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
     "url": "https://www.qbitai.com/2026/12/516096.html",
     "source": "量子位",
@@ -52,11 +94,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "3 小时前"
+    "heat": 86,
+    "time": "19 小时前"
   },
   {
-    "id": 5,
+    "id": 8,
     "title": "千问创作上线HappyWan，首次生成限时免费",
     "url": "https://www.qbitai.com/2026/12/516091.html",
     "source": "量子位",
@@ -67,33 +109,7 @@
     ],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 90,
-    "time": "7 小时前"
-  },
-  {
-    "id": 6,
-    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-    "url": "https://www.qbitai.com/2026/12/516032.html",
-    "source": "量子位",
-    "summary": "站到人与AI第一次交换意图的入口",
-    "tldr": "站到人与AI第一次交换意图的入口",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 88,
-    "time": "18 小时前"
-  },
-  {
-    "id": 7,
-    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-    "url": "https://www.qbitai.com/2026/12/515954.html",
-    "source": "量子位",
-    "summary": "87美元搓出复杂3D大作",
-    "tldr": "87美元搓出复杂3D大作",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 86,
-    "time": "1 天前"
+    "heat": 84,
+    "time": "23 小时前"
   }
 ]
