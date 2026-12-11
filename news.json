@@ -1,115 +1,97 @@
 [
   {
     "id": 1,
-    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-    "url": "https://www.qbitai.com/2026/12/516225.html",
+    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+    "url": "https://www.qbitai.com/2026/12/516515.html",
     "source": "量子位",
-    "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-    "tldr": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-    "keyPoints": [
-      "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。",
-      "这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
+    "summary": "接入1.5万插件",
+    "tldr": "接入1.5万插件",
+    "keyPoints": [],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
     "heat": 98,
-    "time": "10 小时前"
+    "time": "2 小时前"
   },
   {
     "id": 2,
-    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-    "url": "https://www.qbitai.com/2026/12/516214.html",
+    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+    "url": "https://www.qbitai.com/2026/12/516501.html",
     "source": "量子位",
-    "summary": "白菜价满血MiniMax H3",
-    "tldr": "白菜价满血MiniMax H3",
-    "keyPoints": [],
+    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+    "tldr": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+    "keyPoints": [
+      "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域"
+    ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 96,
-    "time": "11 小时前"
+    "time": "2 小时前"
   },
   {
     "id": 3,
-    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-    "url": "https://www.qbitai.com/2026/12/516191.html",
+    "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+    "url": "https://www.qbitai.com/2026/12/516470.html",
     "source": "量子位",
-    "summary": "技术闭环始终取决于核心业务场景。",
-    "tldr": "技术闭环始终取决于核心业务场景。",
+    "summary": "全系标配3颗激光雷达+英伟达Thor",
+    "tldr": "全系标配3颗激光雷达+英伟达Thor",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 94,
-    "time": "16 小时前"
+    "time": "3 小时前"
   },
   {
     "id": 4,
-    "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-    "url": "https://www.qbitai.com/2026/12/516148.html",
+    "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516452.html",
     "source": "量子位",
-    "summary": "全球大模型代码能力强弱分化明显",
-    "tldr": "全球大模型代码能力强弱分化明显",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 92,
-    "time": "17 小时前"
-  },
-  {
-    "id": 5,
-    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-    "url": "https://www.qbitai.com/2026/12/516144.html",
-    "source": "量子位",
-    "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
-    "tldr": "代码能力专项TOP10 国模仅剩MiniMax M4",
-    "keyPoints": [
-      "代码能力专项TOP10 国模仅剩MiniMax M4"
-    ],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 90,
-    "time": "17 小时前"
-  },
-  {
-    "id": 6,
-    "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-    "url": "https://www.qbitai.com/2026/12/516116.html",
-    "source": "量子位",
-    "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
-    "tldr": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
-    "keyPoints": [
-      "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中"
-    ],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 88,
-    "time": "18 小时前"
-  },
-  {
-    "id": 7,
-    "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-    "url": "https://www.qbitai.com/2026/12/516096.html",
-    "source": "量子位",
-    "summary": "MEET2027智能未来大会",
-    "tldr": "MEET2027智能未来大会",
+    "summary": "通用智能正在从屏幕走向物理世界",
+    "tldr": "通用智能正在从屏幕走向物理世界",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 86,
-    "time": "19 小时前"
+    "heat": 92,
+    "time": "3 小时前"
   },
   {
-    "id": 8,
-    "title": "千问创作上线HappyWan，首次生成限时免费",
-    "url": "https://www.qbitai.com/2026/12/516091.html",
+    "id": 5,
+    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+    "url": "https://www.qbitai.com/2026/12/516410.html",
     "source": "量子位",
-    "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-    "tldr": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+    "summary": "激辩Agent时代",
+    "tldr": "激辩Agent时代",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 90,
+    "time": "18 小时前"
+  },
+  {
+    "id": 6,
+    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+    "url": "https://www.qbitai.com/2026/12/516393.html",
+    "source": "量子位",
+    "summary": "触觉训练数据暴涨近10倍",
+    "tldr": "触觉训练数据暴涨近10倍",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 88,
+    "time": "20 小时前"
+  },
+  {
+    "id": 7,
+    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+    "url": "https://www.qbitai.com/2026/12/516326.html",
+    "source": "量子位",
+    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+    "tldr": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
     "keyPoints": [
-      "千问创作首发上线阿里新一代视频生成大模型HappyWan"
+      "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
     ],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 84,
-    "time": "23 小时前"
+    "heat": 86,
+    "time": "22 小时前"
   }
 ]
