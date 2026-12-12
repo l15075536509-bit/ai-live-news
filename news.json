@@ -1,6 +1,75 @@
 [
   {
     "id": 1,
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "url": "https://www.qbitai.com/2026/12/516661.html",
+    "source": "量子位",
+    "summary": "两款语音模型，一并放送",
+    "tldr": "两款语音模型，一并放送",
+    "keyPoints": [],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
+    "heat": 98,
+    "time": "15 小时前"
+  },
+  {
+    "id": 2,
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "url": "https://www.qbitai.com/2026/12/516571.html",
+    "source": "量子位",
+    "summary": "SenseNova Realita",
+    "tldr": "SenseNova Realita",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "15 小时前"
+  },
+  {
+    "id": 3,
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "url": "https://www.qbitai.com/2026/12/516554.html",
+    "source": "量子位",
+    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+    "tldr": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+    "keyPoints": [
+      "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "20 小时前"
+  },
+  {
+    "id": 4,
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "url": "https://www.qbitai.com/2026/12/516549.html",
+    "source": "量子位",
+    "summary": "攻坚整机推理、端云协同与内生安全三道关",
+    "tldr": "攻坚整机推理、端云协同与内生安全三道关",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "20 小时前"
+  },
+  {
+    "id": 5,
+    "title": "刚刚，OpenAI被曝解散了数学团队",
+    "url": "https://www.qbitai.com/2026/12/516523.html",
+    "source": "量子位",
+    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+    "tldr": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+    "keyPoints": [
+      "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 90,
+    "time": "23 小时前"
+  },
+  {
+    "id": 6,
     "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
     "url": "https://www.qbitai.com/2026/12/516515.html",
     "source": "量子位",
@@ -9,11 +78,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 98,
-    "time": "2 小时前"
+    "heat": 88,
+    "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 7,
     "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
     "url": "https://www.qbitai.com/2026/12/516501.html",
     "source": "量子位",
@@ -24,11 +93,11 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "2 小时前"
+    "heat": 86,
+    "time": "1 天前"
   },
   {
-    "id": 3,
+    "id": 8,
     "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
     "url": "https://www.qbitai.com/2026/12/516470.html",
     "source": "量子位",
@@ -37,11 +106,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 94,
-    "time": "3 小时前"
+    "heat": 84,
+    "time": "1 天前"
   },
   {
-    "id": 4,
+    "id": 9,
     "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
     "url": "https://www.qbitai.com/2026/12/516452.html",
     "source": "量子位",
@@ -50,48 +119,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "3 小时前"
-  },
-  {
-    "id": 5,
-    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-    "url": "https://www.qbitai.com/2026/12/516410.html",
-    "source": "量子位",
-    "summary": "激辩Agent时代",
-    "tldr": "激辩Agent时代",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "18 小时前"
-  },
-  {
-    "id": 6,
-    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-    "url": "https://www.qbitai.com/2026/12/516393.html",
-    "source": "量子位",
-    "summary": "触觉训练数据暴涨近10倍",
-    "tldr": "触觉训练数据暴涨近10倍",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 88,
-    "time": "20 小时前"
-  },
-  {
-    "id": 7,
-    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-    "url": "https://www.qbitai.com/2026/12/516326.html",
-    "source": "量子位",
-    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-    "tldr": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-    "keyPoints": [
-      "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
-    ],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 86,
-    "time": "22 小时前"
+    "heat": 82,
+    "time": "1 天前"
   }
 ]
