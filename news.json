@@ -1,6 +1,60 @@
 [
   {
     "id": 1,
+    "title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "url": "https://www.qbitai.com/2026/12/516721.html",
+    "source": "量子位",
+    "summary": "纯代码Coding出有声视频",
+    "tldr": "纯代码Coding出有声视频",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 98,
+    "time": "21 小时前"
+  },
+  {
+    "id": 2,
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516713.html",
+    "source": "量子位",
+    "summary": "机器人必须及时应对变化",
+    "tldr": "机器人必须及时应对变化",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "23 小时前"
+  },
+  {
+    "id": 3,
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "url": "https://www.qbitai.com/2026/12/516705.html",
+    "source": "量子位",
+    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+    "tldr": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+    "keyPoints": [
+      "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "1 天前"
+  },
+  {
+    "id": 4,
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "url": "https://www.qbitai.com/2026/12/516677.html",
+    "source": "量子位",
+    "summary": "把自家生态整闭环了",
+    "tldr": "把自家生态整闭环了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "1 天前"
+  },
+  {
+    "id": 5,
     "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
     "url": "https://www.qbitai.com/2026/12/516661.html",
     "source": "量子位",
@@ -9,11 +63,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 98,
-    "time": "15 小时前"
+    "heat": 90,
+    "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 6,
     "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
     "url": "https://www.qbitai.com/2026/12/516571.html",
     "source": "量子位",
@@ -22,11 +76,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "15 小时前"
+    "heat": 88,
+    "time": "1 天前"
   },
   {
-    "id": 3,
+    "id": 7,
     "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
     "url": "https://www.qbitai.com/2026/12/516554.html",
     "source": "量子位",
@@ -37,11 +91,11 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 94,
-    "time": "20 小时前"
+    "heat": 86,
+    "time": "1 天前"
   },
   {
-    "id": 4,
+    "id": 8,
     "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
     "url": "https://www.qbitai.com/2026/12/516549.html",
     "source": "量子位",
@@ -50,11 +104,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "20 小时前"
+    "heat": 84,
+    "time": "1 天前"
   },
   {
-    "id": 5,
+    "id": 9,
     "title": "刚刚，OpenAI被曝解散了数学团队",
     "url": "https://www.qbitai.com/2026/12/516523.html",
     "source": "量子位",
@@ -63,60 +117,6 @@
     "keyPoints": [
       "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
     ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "23 小时前"
-  },
-  {
-    "id": 6,
-    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-    "url": "https://www.qbitai.com/2026/12/516515.html",
-    "source": "量子位",
-    "summary": "接入1.5万插件",
-    "tldr": "接入1.5万插件",
-    "keyPoints": [],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 88,
-    "time": "1 天前"
-  },
-  {
-    "id": 7,
-    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-    "url": "https://www.qbitai.com/2026/12/516501.html",
-    "source": "量子位",
-    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-    "tldr": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-    "keyPoints": [
-      "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 86,
-    "time": "1 天前"
-  },
-  {
-    "id": 8,
-    "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-    "url": "https://www.qbitai.com/2026/12/516470.html",
-    "source": "量子位",
-    "summary": "全系标配3颗激光雷达+英伟达Thor",
-    "tldr": "全系标配3颗激光雷达+英伟达Thor",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 84,
-    "time": "1 天前"
-  },
-  {
-    "id": 9,
-    "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-    "url": "https://www.qbitai.com/2026/12/516452.html",
-    "source": "量子位",
-    "summary": "通用智能正在从屏幕走向物理世界",
-    "tldr": "通用智能正在从屏幕走向物理世界",
-    "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 82,
