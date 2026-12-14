@@ -1,6 +1,88 @@
 [
   {
     "id": 1,
+    "title": "2026年度AI十大趋势发布｜量子位智库",
+    "url": "https://www.qbitai.com/2026/12/516918.html",
+    "source": "量子位",
+    "summary": "如何组织智能成为关键命题",
+    "tldr": "如何组织智能成为关键命题",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 98,
+    "time": "12 小时前"
+  },
+  {
+    "id": 2,
+    "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516849.html",
+    "source": "量子位",
+    "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+    "tldr": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+    "keyPoints": [
+      "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "20 小时前"
+  },
+  {
+    "id": 3,
+    "title": "OpenAI证明π与e代数独立，只用21页",
+    "url": "https://www.qbitai.com/2026/12/516837.html",
+    "source": "量子位",
+    "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+    "tldr": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+    "keyPoints": [
+      "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "20 小时前"
+  },
+  {
+    "id": 4,
+    "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 &#124; MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516815.html",
+    "source": "量子位",
+    "summary": "“AI时代的奈飞正在冉冉升起”",
+    "tldr": "“AI时代的奈飞正在冉冉升起”",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "23 小时前"
+  },
+  {
+    "id": 5,
+    "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+    "url": "https://www.qbitai.com/2026/12/516751.html",
+    "source": "量子位",
+    "summary": "数学家已验证",
+    "tldr": "数学家已验证",
+    "keyPoints": [],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
+    "heat": 90,
+    "time": "23 小时前"
+  },
+  {
+    "id": 6,
+    "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+    "url": "https://www.qbitai.com/2026/12/516739.html",
+    "source": "量子位",
+    "summary": "奥特曼：OpenAI彻底回来了",
+    "tldr": "奥特曼：OpenAI彻底回来了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 88,
+    "time": "23 小时前"
+  },
+  {
+    "id": 7,
     "title": "Qwen-SVG离大谱，连声音都能Coding了",
     "url": "https://www.qbitai.com/2026/12/516721.html",
     "source": "量子位",
@@ -9,11 +91,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 98,
-    "time": "21 小时前"
+    "heat": 86,
+    "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 8,
     "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
     "url": "https://www.qbitai.com/2026/12/516713.html",
     "source": "量子位",
@@ -22,11 +104,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "23 小时前"
+    "heat": 84,
+    "time": "1 天前"
   },
   {
-    "id": 3,
+    "id": 9,
     "title": "听懂，正在成为端侧智能的“第一瓶颈”",
     "url": "https://www.qbitai.com/2026/12/516705.html",
     "source": "量子位",
@@ -37,89 +119,7 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 94,
-    "time": "1 天前"
-  },
-  {
-    "id": 4,
-    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-    "url": "https://www.qbitai.com/2026/12/516677.html",
-    "source": "量子位",
-    "summary": "把自家生态整闭环了",
-    "tldr": "把自家生态整闭环了",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 92,
-    "time": "1 天前"
-  },
-  {
-    "id": 5,
-    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-    "url": "https://www.qbitai.com/2026/12/516661.html",
-    "source": "量子位",
-    "summary": "两款语音模型，一并放送",
-    "tldr": "两款语音模型，一并放送",
-    "keyPoints": [],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 90,
-    "time": "1 天前"
-  },
-  {
-    "id": 6,
-    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-    "url": "https://www.qbitai.com/2026/12/516571.html",
-    "source": "量子位",
-    "summary": "SenseNova Realita",
-    "tldr": "SenseNova Realita",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 88,
-    "time": "1 天前"
-  },
-  {
-    "id": 7,
-    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-    "url": "https://www.qbitai.com/2026/12/516554.html",
-    "source": "量子位",
-    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-    "tldr": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-    "keyPoints": [
-      "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 86,
-    "time": "1 天前"
-  },
-  {
-    "id": 8,
-    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-    "url": "https://www.qbitai.com/2026/12/516549.html",
-    "source": "量子位",
-    "summary": "攻坚整机推理、端云协同与内生安全三道关",
-    "tldr": "攻坚整机推理、端云协同与内生安全三道关",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 84,
-    "time": "1 天前"
-  },
-  {
-    "id": 9,
-    "title": "刚刚，OpenAI被曝解散了数学团队",
-    "url": "https://www.qbitai.com/2026/12/516523.html",
-    "source": "量子位",
-    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-    "tldr": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-    "keyPoints": [
-      "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
     "heat": 82,
-    "time": "1 天前"
+    "time": "2 天前"
   }
 ]
