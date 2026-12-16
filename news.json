@@ -1,6 +1,47 @@
 [
   {
     "id": 1,
+    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+    "url": "https://www.qbitai.com/2026/12/517454.html",
+    "source": "量子位",
+    "summary": "商汤SenseNova 6.9 Flash",
+    "tldr": "商汤SenseNova 6.9 Flash",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 98,
+    "time": "16 小时前"
+  },
+  {
+    "id": 2,
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "url": "https://www.qbitai.com/2026/12/517395.html",
+    "source": "量子位",
+    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+    "tldr": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+    "keyPoints": [
+      "世界模型不必二选一，群核开始批量生产机器人训练教材。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "18 小时前"
+  },
+  {
+    "id": 3,
+    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+    "url": "https://www.qbitai.com/2026/12/517350.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 94,
+    "time": "20 小时前"
+  },
+  {
+    "id": 4,
     "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
     "url": "https://www.qbitai.com/2026/12/517336.html",
     "source": "量子位",
@@ -9,11 +50,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 98,
-    "time": "1 小时前"
+    "heat": 92,
+    "time": "21 小时前"
   },
   {
-    "id": 2,
+    "id": 5,
     "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
     "url": "https://www.qbitai.com/2026/12/517305.html",
     "source": "量子位",
@@ -22,11 +63,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "3 小时前"
+    "heat": 90,
+    "time": "23 小时前"
   },
   {
-    "id": 3,
+    "id": 6,
     "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
     "url": "https://www.qbitai.com/2026/12/517293.html",
     "source": "量子位",
@@ -37,11 +78,11 @@
     ],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 94,
-    "time": "5 小时前"
+    "heat": 88,
+    "time": "1 天前"
   },
   {
-    "id": 4,
+    "id": 7,
     "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
     "url": "https://www.qbitai.com/2026/12/517263.html",
     "source": "量子位",
@@ -50,22 +91,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "7 小时前"
-  },
-  {
-    "id": 5,
-    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-    "url": "https://www.qbitai.com/2026/12/517224.html",
-    "source": "量子位",
-    "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-    "tldr": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-    "keyPoints": [
-      "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
+    "heat": 86,
     "time": "1 天前"
   }
 ]
