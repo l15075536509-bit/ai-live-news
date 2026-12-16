@@ -1,6 +1,88 @@
 [
   {
     "id": 1,
+    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+    "url": "https://www.qbitai.com/2026/12/517538.html",
+    "source": "量子位",
+    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+    "tldr": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+    "keyPoints": [
+      "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "11 小时前"
+  },
+  {
+    "id": 2,
+    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+    "url": "https://www.qbitai.com/2026/12/517531.html",
+    "source": "量子位",
+    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+    "tldr": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.",
+    "keyPoints": [
+      "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1."
+    ],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 96,
+    "time": "13 小时前"
+  },
+  {
+    "id": 3,
+    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+    "url": "https://www.qbitai.com/2026/12/517527.html",
+    "source": "量子位",
+    "summary": "多场景交互AI硬件解决方案发布",
+    "tldr": "多场景交互AI硬件解决方案发布",
+    "keyPoints": [],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 94,
+    "time": "13 小时前"
+  },
+  {
+    "id": 4,
+    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+    "url": "https://www.qbitai.com/2026/12/517519.html",
+    "source": "量子位",
+    "summary": "怎么开的？没准你也能自己搓一个",
+    "tldr": "怎么开的？没准你也能自己搓一个",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 92,
+    "time": "19 小时前"
+  },
+  {
+    "id": 5,
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "url": "https://www.qbitai.com/2026/12/517511.html",
+    "source": "量子位",
+    "summary": "“每瓦吞吐量就是收入。”",
+    "tldr": "“每瓦吞吐量就是收入。”",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 90,
+    "time": "19 小时前"
+  },
+  {
+    "id": 6,
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 &#124; MEET2027",
+    "url": "https://www.qbitai.com/2026/12/517503.html",
+    "source": "量子位",
+    "summary": "重塑算力分配",
+    "tldr": "重塑算力分配",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 88,
+    "time": "20 小时前"
+  },
+  {
+    "id": 7,
     "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
     "url": "https://www.qbitai.com/2026/12/517454.html",
     "source": "量子位",
@@ -9,11 +91,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 98,
-    "time": "16 小时前"
+    "heat": 86,
+    "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 8,
     "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
     "url": "https://www.qbitai.com/2026/12/517395.html",
     "source": "量子位",
@@ -24,74 +106,7 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "18 小时前"
-  },
-  {
-    "id": 3,
-    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-    "url": "https://www.qbitai.com/2026/12/517350.html",
-    "source": "量子位",
-    "summary": "",
-    "tldr": "",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 94,
-    "time": "20 小时前"
-  },
-  {
-    "id": 4,
-    "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-    "url": "https://www.qbitai.com/2026/12/517336.html",
-    "source": "量子位",
-    "summary": "真机闭环决策迈入亚秒级",
-    "tldr": "真机闭环决策迈入亚秒级",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 92,
-    "time": "21 小时前"
-  },
-  {
-    "id": 5,
-    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-    "url": "https://www.qbitai.com/2026/12/517305.html",
-    "source": "量子位",
-    "summary": "给出AI走出手机的新方向",
-    "tldr": "给出AI走出手机的新方向",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "23 小时前"
-  },
-  {
-    "id": 6,
-    "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-    "url": "https://www.qbitai.com/2026/12/517293.html",
-    "source": "量子位",
-    "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
-    "tldr": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
-    "keyPoints": [
-      "Param3DBench：面向编程智能体的参数化三维资产评测体系"
-    ],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 88,
-    "time": "1 天前"
-  },
-  {
-    "id": 7,
-    "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-    "url": "https://www.qbitai.com/2026/12/517263.html",
-    "source": "量子位",
-    "summary": "AI动作戏迈入专业影视级",
-    "tldr": "AI动作戏迈入专业影视级",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 86,
+    "heat": 84,
     "time": "1 天前"
   }
 ]
