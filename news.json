@@ -1,112 +1,114 @@
 [
   {
     "id": 1,
-    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-    "url": "https://www.qbitai.com/2026/12/517538.html",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "url": "https://www.qbitai.com/2026/12/517829.html",
     "source": "量子位",
-    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-    "tldr": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-    "keyPoints": [
-      "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
-    ],
+    "summary": "跨本体跨任务零样本泛化",
+    "tldr": "跨本体跨任务零样本泛化",
+    "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 98,
-    "time": "1 天前"
+    "time": "16 小时前"
   },
   {
     "id": 2,
-    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-    "url": "https://www.qbitai.com/2026/12/517531.html",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "url": "https://www.qbitai.com/2026/12/517821.html",
     "source": "量子位",
-    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-    "tldr": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.",
-    "keyPoints": [
-      "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1."
-    ],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
+    "summary": "24小时AI自主科研系统，完全开源",
+    "tldr": "24小时AI自主科研系统，完全开源",
+    "keyPoints": [],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
     "heat": 96,
-    "time": "1 天前"
+    "time": "16 小时前"
   },
   {
     "id": 3,
-    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-    "url": "https://www.qbitai.com/2026/12/517527.html",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "url": "https://www.qbitai.com/2026/12/517805.html",
     "source": "量子位",
-    "summary": "多场景交互AI硬件解决方案发布",
-    "tldr": "多场景交互AI硬件解决方案发布",
-    "keyPoints": [],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 94,
-    "time": "1 天前"
-  },
-  {
-    "id": 4,
-    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-    "url": "https://www.qbitai.com/2026/12/517519.html",
-    "source": "量子位",
-    "summary": "怎么开的？没准你也能自己搓一个",
-    "tldr": "怎么开的？没准你也能自己搓一个",
+    "summary": "国产算力生态迎来新变量",
+    "tldr": "国产算力生态迎来新变量",
     "keyPoints": [],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
+    "heat": 94,
+    "time": "17 小时前"
+  },
+  {
+    "id": 4,
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "url": "https://www.qbitai.com/2026/12/517786.html",
+    "source": "量子位",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "tldr": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "keyPoints": [
+      "威云创达以空间智能与异构算力底座支撑物理AI落地"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
     "heat": 92,
-    "time": "1 天前"
+    "time": "18 小时前"
   },
   {
     "id": 5,
-    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-    "url": "https://www.qbitai.com/2026/12/517511.html",
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "url": "https://www.qbitai.com/2026/12/517780.html",
     "source": "量子位",
-    "summary": "“每瓦吞吐量就是收入。”",
-    "tldr": "“每瓦吞吐量就是收入。”",
-    "keyPoints": [],
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "tldr": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "keyPoints": [
+      "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相"
+    ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 90,
-    "time": "1 天前"
+    "time": "18 小时前"
   },
   {
     "id": 6,
-    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 &#124; MEET2027",
-    "url": "https://www.qbitai.com/2026/12/517503.html",
+    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "url": "https://www.qbitai.com/2026/12/517765.html",
     "source": "量子位",
-    "summary": "重塑算力分配",
-    "tldr": "重塑算力分配",
+    "summary": "",
+    "tldr": "",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 88,
-    "time": "1 天前"
+    "time": "18 小时前"
   },
   {
     "id": 7,
-    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-    "url": "https://www.qbitai.com/2026/12/517454.html",
+    "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+    "url": "https://www.qbitai.com/2026/12/517693.html",
     "source": "量子位",
-    "summary": "商汤SenseNova 6.9 Flash",
-    "tldr": "商汤SenseNova 6.9 Flash",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
+    "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+    "tldr": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+    "keyPoints": [
+      "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子"
+    ],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
     "heat": 86,
-    "time": "2 天前"
+    "time": "22 小时前"
   },
   {
     "id": 8,
-    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-    "url": "https://www.qbitai.com/2026/12/517395.html",
+    "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+    "url": "https://www.qbitai.com/2026/12/517687.html",
     "source": "量子位",
-    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-    "tldr": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+    "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
+    "tldr": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
     "keyPoints": [
-      "世界模型不必二选一，群核开始批量生产机器人训练教材。"
+      "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级"
     ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
     "heat": 84,
-    "time": "2 天前"
+    "time": "22 小时前"
   }
 ]
