@@ -1,6 +1,73 @@
 [
   {
     "id": 1,
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "url": "https://www.qbitai.com/2026/12/518009.html",
+    "source": "量子位",
+    "summary": "没拍到的东西，也能被AI猜出来了！",
+    "tldr": "没拍到的东西，也能被AI猜出来了！",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "11 小时前"
+  },
+  {
+    "id": 2,
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "url": "https://www.qbitai.com/2026/12/517999.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "20 小时前"
+  },
+  {
+    "id": 3,
+    "title": "AI正在推动生物工程走向可编程时代 &#124; 分子之心张德强@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/517993.html",
+    "source": "量子位",
+    "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "tldr": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "keyPoints": [
+      "从预测结构到设计功能，生命科学迎来关键跃迁"
+    ],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 94,
+    "time": "1 天前"
+  },
+  {
+    "id": 4,
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "url": "https://www.qbitai.com/2026/12/517995.html",
+    "source": "量子位",
+    "summary": "未来数学论文的价值更多体现在叙事上",
+    "tldr": "未来数学论文的价值更多体现在叙事上",
+    "keyPoints": [],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
+    "heat": 92,
+    "time": "1 天前"
+  },
+  {
+    "id": 5,
+    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+    "url": "https://www.qbitai.com/2026/12/517989.html",
+    "source": "量子位",
+    "summary": "编程成本暴降30%",
+    "tldr": "编程成本暴降30%",
+    "keyPoints": [],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 90,
+    "time": "1 天前"
+  },
+  {
+    "id": 6,
     "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
     "url": "https://www.qbitai.com/2026/12/517972.html",
     "source": "量子位",
@@ -9,11 +76,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 98,
+    "heat": 88,
     "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 7,
     "title": "对话陈安妮：搞破产了都要做仿生Agent",
     "url": "https://www.qbitai.com/2026/12/517876.html",
     "source": "量子位",
@@ -22,61 +89,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
+    "heat": 86,
     "time": "1 天前"
-  },
-  {
-    "id": 3,
-    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-    "url": "https://www.qbitai.com/2026/12/517829.html",
-    "source": "量子位",
-    "summary": "跨本体跨任务零样本泛化",
-    "tldr": "跨本体跨任务零样本泛化",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 94,
-    "time": "2 天前"
-  },
-  {
-    "id": 4,
-    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-    "url": "https://www.qbitai.com/2026/12/517821.html",
-    "source": "量子位",
-    "summary": "24小时AI自主科研系统，完全开源",
-    "tldr": "24小时AI自主科研系统，完全开源",
-    "keyPoints": [],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 92,
-    "time": "2 天前"
-  },
-  {
-    "id": 5,
-    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-    "url": "https://www.qbitai.com/2026/12/517805.html",
-    "source": "量子位",
-    "summary": "国产算力生态迎来新变量",
-    "tldr": "国产算力生态迎来新变量",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 90,
-    "time": "2 天前"
-  },
-  {
-    "id": 6,
-    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-    "url": "https://www.qbitai.com/2026/12/517786.html",
-    "source": "量子位",
-    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-    "tldr": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-    "keyPoints": [
-      "威云创达以空间智能与异构算力底座支撑物理AI落地"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 88,
-    "time": "2 天前"
   }
 ]
