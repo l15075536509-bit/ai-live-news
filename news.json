@@ -1,6 +1,88 @@
 [
   {
     "id": 1,
+    "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+    "url": "https://www.qbitai.com/2026/12/518444.html",
+    "source": "量子位",
+    "summary": "“把AI当外挂换不来生产力”",
+    "tldr": "“把AI当外挂换不来生产力”",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "2 小时前"
+  },
+  {
+    "id": 2,
+    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "url": "https://www.qbitai.com/2026/12/518369.html",
+    "source": "量子位",
+    "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+    "tldr": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+    "keyPoints": [
+      "不懂专业编程，也能用代码拍出商业级广告和CG感大片"
+    ],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 96,
+    "time": "9 小时前"
+  },
+  {
+    "id": 3,
+    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+    "url": "https://www.qbitai.com/2026/12/518337.html",
+    "source": "量子位",
+    "summary": "一场实操、六场分享，全景透视大模型高性能推理",
+    "tldr": "一场实操、六场分享，全景透视大模型高性能推理",
+    "keyPoints": [
+      "一场实操、六场分享，全景透视大模型高性能推理"
+    ],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 94,
+    "time": "10 小时前"
+  },
+  {
+    "id": 4,
+    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+    "url": "https://www.qbitai.com/2026/12/518294.html",
+    "source": "量子位",
+    "summary": "五款Agent中仅一款通过率超50%",
+    "tldr": "五款Agent中仅一款通过率超50%",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "12 小时前"
+  },
+  {
+    "id": 5,
+    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "url": "https://www.qbitai.com/2026/12/518289.html",
+    "source": "量子位",
+    "summary": "把“人机共生社会”装进一个手机App",
+    "tldr": "把“人机共生社会”装进一个手机App",
+    "keyPoints": [],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 90,
+    "time": "14 小时前"
+  },
+  {
+    "id": 6,
+    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "url": "https://www.qbitai.com/2026/12/518286.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 88,
+    "time": "16 小时前"
+  },
+  {
+    "id": 7,
     "title": "端侧AI“撞线前夜”已至 &#124; 面壁姚远@MEET2027",
     "url": "https://www.qbitai.com/2026/12/518200.html",
     "source": "量子位",
@@ -9,104 +91,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "15 小时前"
-  },
-  {
-    "id": 2,
-    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-    "url": "https://www.qbitai.com/2026/12/518186.html",
-    "source": "量子位",
-    "summary": "从算得更少转向硬件代价最小",
-    "tldr": "从算得更少转向硬件代价最小",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 96,
-    "time": "15 小时前"
-  },
-  {
-    "id": 3,
-    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-    "url": "https://www.qbitai.com/2026/12/518072.html",
-    "source": "量子位",
-    "summary": "俄罗斯方块专治顶级AI",
-    "tldr": "俄罗斯方块专治顶级AI",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 94,
-    "time": "15 小时前"
-  },
-  {
-    "id": 4,
-    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-    "url": "https://www.qbitai.com/2026/12/518024.html",
-    "source": "量子位",
-    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-    "tldr": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.",
-    "keyPoints": [
-      "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0."
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 92,
-    "time": "15 小时前"
-  },
-  {
-    "id": 5,
-    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-    "url": "https://www.qbitai.com/2026/12/518027.html",
-    "source": "量子位",
-    "summary": "科学大模型正在突破人类感知极限",
-    "tldr": "科学大模型正在突破人类感知极限",
-    "keyPoints": [],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 90,
-    "time": "19 小时前"
-  },
-  {
-    "id": 6,
-    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-    "url": "https://www.qbitai.com/2026/12/518025.html",
-    "source": "量子位",
-    "summary": "一方客厅养一方机器人，专治买完吃灰",
-    "tldr": "一方客厅养一方机器人，专治买完吃灰",
-    "keyPoints": [],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 88,
-    "time": "19 小时前"
-  },
-  {
-    "id": 7,
-    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-    "url": "https://www.qbitai.com/2026/12/518022.html",
-    "source": "量子位",
-    "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-    "tldr": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-    "keyPoints": [
-      "还在被写论文折磨的朋友，速速带上自家Agent来偷师！"
-    ],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
     "heat": 86,
-    "time": "21 小时前"
-  },
-  {
-    "id": 8,
-    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-    "url": "https://www.qbitai.com/2026/12/518018.html",
-    "source": "量子位",
-    "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
-    "tldr": "A社禁止外人用Claude研究预训练，自家模型却不受限",
-    "keyPoints": [
-      "A社禁止外人用Claude研究预训练，自家模型却不受限"
-    ],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 84,
-    "time": "21 小时前"
+    "time": "1 天前"
   }
 ]
