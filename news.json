@@ -1,6 +1,64 @@
 [
   {
     "id": 1,
+    "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+    "url": "https://www.qbitai.com/2026/12/518701.html",
+    "source": "量子位",
+    "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+    "tldr": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+    "keyPoints": [
+      "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "2 小时前"
+  },
+  {
+    "id": 2,
+    "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+    "url": "https://www.qbitai.com/2026/12/518693.html",
+    "source": "量子位",
+    "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+    "tldr": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+    "keyPoints": [
+      "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。"
+    ],
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
+    "heat": 96,
+    "time": "2 小时前"
+  },
+  {
+    "id": 3,
+    "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+    "url": "https://www.qbitai.com/2026/12/518687.html",
+    "source": "量子位",
+    "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+    "tldr": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+    "keyPoints": [
+      "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "2 小时前"
+  },
+  {
+    "id": 4,
+    "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+    "url": "https://www.qbitai.com/2026/12/518477.html",
+    "source": "量子位",
+    "summary": "圣诞额度最高翻倍",
+    "tldr": "圣诞额度最高翻倍",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "5 小时前"
+  },
+  {
+    "id": 5,
     "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
     "url": "https://www.qbitai.com/2026/12/518444.html",
     "source": "量子位",
@@ -9,11 +67,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "2 小时前"
+    "heat": 90,
+    "time": "11 小时前"
   },
   {
-    "id": 2,
+    "id": 6,
     "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
     "url": "https://www.qbitai.com/2026/12/518369.html",
     "source": "量子位",
@@ -24,74 +82,7 @@
     ],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 96,
-    "time": "9 小时前"
-  },
-  {
-    "id": 3,
-    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-    "url": "https://www.qbitai.com/2026/12/518337.html",
-    "source": "量子位",
-    "summary": "一场实操、六场分享，全景透视大模型高性能推理",
-    "tldr": "一场实操、六场分享，全景透视大模型高性能推理",
-    "keyPoints": [
-      "一场实操、六场分享，全景透视大模型高性能推理"
-    ],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 94,
-    "time": "10 小时前"
-  },
-  {
-    "id": 4,
-    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
-    "url": "https://www.qbitai.com/2026/12/518294.html",
-    "source": "量子位",
-    "summary": "五款Agent中仅一款通过率超50%",
-    "tldr": "五款Agent中仅一款通过率超50%",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 92,
-    "time": "12 小时前"
-  },
-  {
-    "id": 5,
-    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-    "url": "https://www.qbitai.com/2026/12/518289.html",
-    "source": "量子位",
-    "summary": "把“人机共生社会”装进一个手机App",
-    "tldr": "把“人机共生社会”装进一个手机App",
-    "keyPoints": [],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 90,
-    "time": "14 小时前"
-  },
-  {
-    "id": 6,
-    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-    "url": "https://www.qbitai.com/2026/12/518286.html",
-    "source": "量子位",
-    "summary": "",
-    "tldr": "",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
     "heat": 88,
-    "time": "16 小时前"
-  },
-  {
-    "id": 7,
-    "title": "端侧AI“撞线前夜”已至 &#124; 面壁姚远@MEET2027",
-    "url": "https://www.qbitai.com/2026/12/518200.html",
-    "source": "量子位",
-    "summary": "模型与硬件的协同边界，正在被重新定义",
-    "tldr": "模型与硬件的协同边界，正在被重新定义",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 86,
-    "time": "1 天前"
+    "time": "18 小时前"
   }
 ]
