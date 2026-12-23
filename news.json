@@ -1,6 +1,49 @@
 [
   {
     "id": 1,
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "source": "量子位",
+    "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "tldr": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "keyPoints": [
+      "虚拟细胞研发的新药正式进入人体试验阶段。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "9 分钟前"
+  },
+  {
+    "id": 2,
+    "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+    "url": "https://www.qbitai.com/2026/12/518942.html",
+    "source": "量子位",
+    "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+    "tldr": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+    "keyPoints": [
+      "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "16 分钟前"
+  },
+  {
+    "id": 3,
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "url": "https://www.qbitai.com/2026/12/518900.html",
+    "source": "量子位",
+    "summary": "“已经一年没手写代码了”",
+    "tldr": "“已经一年没手写代码了”",
+    "keyPoints": [],
+    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
+    "category": "开源工具",
+    "heat": 94,
+    "time": "4 小时前"
+  },
+  {
+    "id": 4,
     "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
     "url": "https://www.qbitai.com/2026/12/518871.html",
     "source": "量子位",
@@ -9,11 +52,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "4 小时前"
+    "heat": 92,
+    "time": "14 小时前"
   },
   {
-    "id": 2,
+    "id": 5,
     "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
     "url": "https://www.qbitai.com/2026/12/518852.html",
     "source": "量子位",
@@ -22,11 +65,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 96,
-    "time": "5 小时前"
+    "heat": 90,
+    "time": "16 小时前"
   },
   {
-    "id": 3,
+    "id": 6,
     "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
     "url": "https://www.qbitai.com/2026/12/518786.html",
     "source": "量子位",
@@ -37,37 +80,7 @@
     ],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 94,
-    "time": "12 小时前"
-  },
-  {
-    "id": 4,
-    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-    "url": "https://www.qbitai.com/2026/12/518752.html",
-    "source": "量子位",
-    "summary": "本来只是查个小漏洞，结果一路追到了1996年",
-    "tldr": "本来只是查个小漏洞，结果一路追到了1996年",
-    "keyPoints": [
-      "本来只是查个小漏洞，结果一路追到了1996年"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 92,
-    "time": "13 小时前"
-  },
-  {
-    "id": 5,
-    "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-    "url": "https://www.qbitai.com/2026/12/518730.html",
-    "source": "量子位",
-    "summary": "奥特曼&#038;达里奥专属小情歌笑拉了",
-    "tldr": "奥特曼&#038;达里奥专属小情歌笑拉了",
-    "keyPoints": [
-      "奥特曼&#038;达里奥专属小情歌笑拉了"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "13 小时前"
+    "heat": 88,
+    "time": "22 小时前"
   }
 ]
