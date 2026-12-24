@@ -1,6 +1,19 @@
 [
   {
     "id": 1,
+    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+    "url": "https://www.qbitai.com/2026/12/519077.html",
+    "source": "量子位",
+    "summary": "通用AI的工业化改造",
+    "tldr": "通用AI的工业化改造",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "1 小时前"
+  },
+  {
+    "id": 2,
     "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
     "url": "https://www.qbitai.com/2026/12/519073.html",
     "source": "量子位",
@@ -11,11 +24,11 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "4 小时前"
+    "heat": 96,
+    "time": "15 小时前"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
     "url": "https://www.qbitai.com/2026/12/519067.html",
     "source": "量子位",
@@ -26,11 +39,11 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 96,
-    "time": "8 小时前"
+    "heat": 94,
+    "time": "18 小时前"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "url": "https://www.qbitai.com/2026/12/519046.html",
     "source": "量子位",
@@ -41,11 +54,11 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 94,
-    "time": "12 小时前"
+    "heat": 92,
+    "time": "22 小时前"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
     "url": "https://www.qbitai.com/2026/12/519021.html",
     "source": "量子位",
@@ -54,11 +67,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "12 小时前"
+    "heat": 90,
+    "time": "23 小时前"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
     "url": "https://www.qbitai.com/2026/12/518952.html",
     "source": "量子位",
@@ -69,11 +82,11 @@
     ],
     "worthReading": "本文聚焦论文研究方向，与 AI 行业趋势相关。",
     "category": "论文研究",
-    "heat": 90,
-    "time": "13 小时前"
+    "heat": 88,
+    "time": "23 小时前"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
     "url": "https://www.qbitai.com/2026/12/518946.html",
     "source": "量子位",
@@ -84,11 +97,11 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 88,
-    "time": "13 小时前"
+    "heat": 86,
+    "time": "1 天前"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
     "url": "https://www.qbitai.com/2026/12/518942.html",
     "source": "量子位",
@@ -99,11 +112,11 @@
     ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 86,
-    "time": "13 小时前"
+    "heat": 84,
+    "time": "1 天前"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
     "url": "https://www.qbitai.com/2026/12/518900.html",
     "source": "量子位",
@@ -112,7 +125,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
     "category": "开源工具",
-    "heat": 84,
-    "time": "18 小时前"
+    "heat": 82,
+    "time": "1 天前"
   }
 ]
