@@ -1,6 +1,34 @@
 [
   {
     "id": 1,
+    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+    "url": "https://www.qbitai.com/2026/12/519396.html",
+    "source": "量子位",
+    "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+    "tldr": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+    "keyPoints": [
+      "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
+    ],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
+    "heat": 98,
+    "time": "1 小时前"
+  },
+  {
+    "id": 2,
+    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "url": "https://www.qbitai.com/2026/12/519354.html",
+    "source": "量子位",
+    "summary": "17个Agent，自己把婚结了、娃养了",
+    "tldr": "17个Agent，自己把婚结了、娃养了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "3 小时前"
+  },
+  {
+    "id": 3,
     "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
     "url": "https://www.qbitai.com/2026/12/519324.html",
     "source": "量子位",
@@ -9,11 +37,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "8 小时前"
+    "heat": 94,
+    "time": "19 小时前"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
     "url": "https://www.qbitai.com/2026/12/519301.html",
     "source": "量子位",
@@ -24,11 +52,11 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 96,
-    "time": "9 小时前"
+    "heat": 92,
+    "time": "19 小时前"
   },
   {
-    "id": 3,
+    "id": 5,
     "title": "Claude Code之父自曝已告别命令行",
     "url": "https://www.qbitai.com/2026/12/519147.html",
     "source": "量子位",
@@ -37,11 +65,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 94,
-    "time": "10 小时前"
+    "heat": 90,
+    "time": "21 小时前"
   },
   {
-    "id": 4,
+    "id": 6,
     "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
     "url": "https://www.qbitai.com/2026/12/519232.html",
     "source": "量子位",
@@ -52,11 +80,11 @@
     ],
     "worthReading": "本文聚焦论文研究方向，与 AI 行业趋势相关。",
     "category": "论文研究",
-    "heat": 92,
-    "time": "11 小时前"
+    "heat": 88,
+    "time": "21 小时前"
   },
   {
-    "id": 5,
+    "id": 7,
     "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
     "url": "https://www.qbitai.com/2026/12/519214.html",
     "source": "量子位",
@@ -65,48 +93,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 90,
-    "time": "11 小时前"
-  },
-  {
-    "id": 6,
-    "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-    "url": "https://www.qbitai.com/2026/12/519165.html",
-    "source": "量子位",
-    "summary": "AI办公四强浮出水面。",
-    "tldr": "AI办公四强浮出水面。",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 88,
-    "time": "13 小时前"
-  },
-  {
-    "id": 7,
-    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-    "url": "https://www.qbitai.com/2026/12/519077.html",
-    "source": "量子位",
-    "summary": "通用AI的工业化改造",
-    "tldr": "通用AI的工业化改造",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
     "heat": 86,
-    "time": "14 小时前"
-  },
-  {
-    "id": 8,
-    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-    "url": "https://www.qbitai.com/2026/12/519073.html",
-    "source": "量子位",
-    "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-    "tldr": "从数据基座到统一训练，让具身模型更快跑起来",
-    "keyPoints": [
-      "从数据基座到统一训练，让具身模型更快跑起来"
-    ],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 84,
-    "time": "1 天前"
+    "time": "22 小时前"
   }
 ]
