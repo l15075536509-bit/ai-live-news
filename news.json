@@ -1,6 +1,34 @@
 [
   {
     "id": 1,
+    "title": "“2027年AI+芯片会像Vibe Coding一样爆发” &#124; 对话北坡",
+    "url": "https://www.qbitai.com/2026/12/519644.html",
+    "source": "量子位",
+    "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+    "tldr": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+    "keyPoints": [
+      "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "11 小时前"
+  },
+  {
+    "id": 2,
+    "title": "千次才5元！DeepSeek开放图片搜索API",
+    "url": "https://www.qbitai.com/2026/12/519626.html",
+    "source": "量子位",
+    "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+    "tldr": "支持以文搜图、以图搜图及局部区域搜索。",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "11 小时前"
+  },
+  {
+    "id": 3,
     "title": "Claude被发现偷删训练数据！A社也承认了",
     "url": "https://www.qbitai.com/2026/12/519593.html",
     "source": "量子位",
@@ -11,11 +39,11 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 98,
-    "time": "2 小时前"
+    "heat": 94,
+    "time": "15 小时前"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
     "url": "https://www.qbitai.com/2026/12/519541.html",
     "source": "量子位",
@@ -24,11 +52,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "3 小时前"
+    "heat": 92,
+    "time": "15 小时前"
   },
   {
-    "id": 3,
+    "id": 5,
     "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
     "url": "https://www.qbitai.com/2026/12/519504.html",
     "source": "量子位",
@@ -37,11 +65,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 94,
-    "time": "3 小时前"
+    "heat": 90,
+    "time": "15 小时前"
   },
   {
-    "id": 4,
+    "id": 6,
     "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
     "url": "https://www.qbitai.com/2026/12/519501.html",
     "source": "量子位",
@@ -50,45 +78,17 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 92,
-    "time": "21 小时前"
+    "heat": 88,
+    "time": "1 天前"
   },
   {
-    "id": 5,
+    "id": 7,
     "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
     "url": "https://www.qbitai.com/2026/12/519486.html",
     "source": "量子位",
     "summary": "Adam之父也差点丢饭碗",
     "tldr": "Adam之父也差点丢饭碗",
     "keyPoints": [],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 90,
-    "time": "21 小时前"
-  },
-  {
-    "id": 6,
-    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-    "url": "https://www.qbitai.com/2026/12/519436.html",
-    "source": "量子位",
-    "summary": "模型、MCP、Agent三大网关合一",
-    "tldr": "模型、MCP、Agent三大网关合一",
-    "keyPoints": [],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 88,
-    "time": "22 小时前"
-  },
-  {
-    "id": 7,
-    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-    "url": "https://www.qbitai.com/2026/12/519396.html",
-    "source": "量子位",
-    "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-    "tldr": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-    "keyPoints": [
-      "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
-    ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
     "heat": 86,
