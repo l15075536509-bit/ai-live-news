@@ -1,6 +1,47 @@
 [
   {
     "id": 1,
+    "title": "Claude被发现偷删训练数据！A社也承认了",
+    "url": "https://www.qbitai.com/2026/12/519593.html",
+    "source": "量子位",
+    "summary": "Claude此前就被质疑故意搞砸AI研究",
+    "tldr": "Claude此前就被质疑故意搞砸AI研究",
+    "keyPoints": [
+      "Claude此前就被质疑故意搞砸AI研究"
+    ],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
+    "heat": 98,
+    "time": "2 小时前"
+  },
+  {
+    "id": 2,
+    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+    "url": "https://www.qbitai.com/2026/12/519541.html",
+    "source": "量子位",
+    "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+    "tldr": "6.3 Astra薅羊毛，薅了个寂寞",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "3 小时前"
+  },
+  {
+    "id": 3,
+    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/519504.html",
+    "source": "量子位",
+    "summary": "产业AI走向去中心化",
+    "tldr": "产业AI走向去中心化",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "3 小时前"
+  },
+  {
+    "id": 4,
     "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
     "url": "https://www.qbitai.com/2026/12/519501.html",
     "source": "量子位",
@@ -9,11 +50,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "10 小时前"
+    "heat": 92,
+    "time": "21 小时前"
   },
   {
-    "id": 2,
+    "id": 5,
     "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
     "url": "https://www.qbitai.com/2026/12/519486.html",
     "source": "量子位",
@@ -22,11 +63,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 96,
-    "time": "10 小时前"
+    "heat": 90,
+    "time": "21 小时前"
   },
   {
-    "id": 3,
+    "id": 6,
     "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
     "url": "https://www.qbitai.com/2026/12/519436.html",
     "source": "量子位",
@@ -35,11 +76,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 94,
-    "time": "12 小时前"
+    "heat": 88,
+    "time": "22 小时前"
   },
   {
-    "id": 4,
+    "id": 7,
     "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
     "url": "https://www.qbitai.com/2026/12/519396.html",
     "source": "量子位",
@@ -50,33 +91,7 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 92,
-    "time": "14 小时前"
-  },
-  {
-    "id": 5,
-    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-    "url": "https://www.qbitai.com/2026/12/519354.html",
-    "source": "量子位",
-    "summary": "17个Agent，自己把婚结了、娃养了",
-    "tldr": "17个Agent，自己把婚结了、娃养了",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 90,
-    "time": "17 小时前"
-  },
-  {
-    "id": 6,
-    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-    "url": "https://www.qbitai.com/2026/12/519324.html",
-    "source": "量子位",
-    "summary": "亮出中国版“AI联合科学家”",
-    "tldr": "亮出中国版“AI联合科学家”",
-    "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
-    "heat": 88,
+    "heat": 86,
     "time": "1 天前"
   }
 ]
