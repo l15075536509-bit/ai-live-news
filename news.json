@@ -1,78 +1,82 @@
 [
   {
     "id": 1,
-    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-    "url": "https://www.qbitai.com/2026/12/519794.html",
+    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "url": "https://www.qbitai.com/2026/12/519945.html",
     "source": "量子位",
-    "summary": "AI正式进入许愿创作时代",
-    "tldr": "AI正式进入许愿创作时代",
+    "summary": "巨头集体拉闸",
+    "tldr": "巨头集体拉闸",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 98,
-    "time": "1 天前"
+    "time": "14 小时前"
   },
   {
     "id": 2,
-    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-    "url": "https://www.qbitai.com/2026/12/519778.html",
+    "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "url": "https://www.qbitai.com/2026/12/519897.html",
     "source": "量子位",
-    "summary": "神经网络只是通向AGI的「脚手架」吗？",
-    "tldr": "神经网络只是通向AGI的「脚手架」吗？",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
+    "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+    "tldr": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+    "keyPoints": [
+      "通过一条可以持续数月的主对话，最多同时推进20项独立任务。"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
     "heat": 96,
-    "time": "1 天前"
+    "time": "16 小时前"
   },
   {
     "id": 3,
-    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-    "url": "https://www.qbitai.com/2026/12/519770.html",
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "url": "https://www.qbitai.com/2026/12/519893.html",
     "source": "量子位",
-    "summary": "终极目标是亲手下架Claude Code",
-    "tldr": "终极目标是亲手下架Claude Code",
+    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+    "tldr": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
     "keyPoints": [
-      "终极目标是亲手下架Claude Code"
+      "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。"
     ],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
+    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
+    "category": "产品动态",
     "heat": 94,
-    "time": "1 天前"
+    "time": "18 小时前"
   },
   {
     "id": 4,
-    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-    "url": "https://www.qbitai.com/2026/12/519757.html",
+    "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "url": "https://www.qbitai.com/2026/12/519889.html",
     "source": "量子位",
-    "summary": "张量的欧几里得几何",
-    "tldr": "张量的欧几里得几何",
-    "keyPoints": [],
+    "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+    "tldr": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+    "keyPoints": [
+      "腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。"
+    ],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 92,
-    "time": "1 天前"
+    "time": "19 小时前"
   },
   {
     "id": 5,
-    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-    "url": "https://www.qbitai.com/2026/12/519737.html",
+    "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+    "url": "https://www.qbitai.com/2026/12/519877.html",
     "source": "量子位",
-    "summary": "一场AI之外的创业潮，已悄然展开",
-    "tldr": "一场AI之外的创业潮，已悄然展开",
+    "summary": "6天时间，从弱BSD干到强BSD",
+    "tldr": "6天时间，从弱BSD干到强BSD",
     "keyPoints": [],
-    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
-    "category": "行业资本",
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
     "heat": 90,
-    "time": "1 天前"
+    "time": "21 小时前"
   },
   {
     "id": 6,
-    "title": "OpenAI要办学校了，年薪270万招六边形校长",
-    "url": "https://www.qbitai.com/2026/12/519708.html",
+    "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "url": "https://www.qbitai.com/2026/12/519851.html",
     "source": "量子位",
-    "summary": "OpenAI要办学校了。",
-    "tldr": "OpenAI要办学校了。",
+    "summary": "",
+    "tldr": "",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
@@ -81,11 +85,11 @@
   },
   {
     "id": 7,
-    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-    "url": "https://www.qbitai.com/2026/12/519693.html",
+    "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+    "url": "https://www.qbitai.com/2026/12/519825.html",
     "source": "量子位",
-    "summary": "AI的数据供给，也要拼工业化",
-    "tldr": "AI的数据供给，也要拼工业化",
+    "summary": "",
+    "tldr": "",
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
@@ -94,17 +98,28 @@
   },
   {
     "id": 8,
-    "title": "“2027年AI+芯片会像Vibe Coding一样爆发” &#124; 对话北坡",
-    "url": "https://www.qbitai.com/2026/12/519644.html",
+    "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+    "url": "https://www.qbitai.com/2026/12/519838.html",
     "source": "量子位",
-    "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
-    "tldr": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
-    "keyPoints": [
-      "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
-    ],
+    "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+    "tldr": "7款在研，1款上市，搭建肾病新药矩阵",
+    "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
     "heat": 84,
+    "time": "1 天前"
+  },
+  {
+    "id": 9,
+    "title": "刚刚，AI解决马桶水溅屁股难题",
+    "url": "https://www.qbitai.com/2026/12/519809.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 82,
     "time": "1 天前"
   }
 ]
