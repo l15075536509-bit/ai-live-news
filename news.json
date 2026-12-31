@@ -1,6 +1,32 @@
 [
   {
     "id": 1,
+    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+    "url": "https://www.qbitai.com/2026/12/520277.html",
+    "source": "量子位",
+    "summary": "",
+    "tldr": "",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "1 小时前"
+  },
+  {
+    "id": 2,
+    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+    "url": "https://www.qbitai.com/2026/12/520260.html",
+    "source": "量子位",
+    "summary": "让前沿模型真正服务于生产",
+    "tldr": "让前沿模型真正服务于生产",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "2 小时前"
+  },
+  {
+    "id": 3,
     "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
     "url": "https://www.qbitai.com/2026/12/520106.html",
     "source": "量子位",
@@ -11,11 +37,11 @@
     ],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 98,
-    "time": "15 小时前"
+    "heat": 94,
+    "time": "21 小时前"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
     "url": "https://www.qbitai.com/2026/12/520088.html",
     "source": "量子位",
@@ -26,11 +52,11 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 96,
-    "time": "17 小时前"
+    "heat": 92,
+    "time": "23 小时前"
   },
   {
-    "id": 3,
+    "id": 5,
     "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
     "url": "https://www.qbitai.com/2026/12/520085.html",
     "source": "量子位",
@@ -41,11 +67,11 @@
     ],
     "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
     "category": "模型发布",
-    "heat": 94,
-    "time": "17 小时前"
+    "heat": 90,
+    "time": "23 小时前"
   },
   {
-    "id": 4,
+    "id": 6,
     "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
     "url": "https://www.qbitai.com/2026/12/520070.html",
     "source": "量子位",
@@ -56,34 +82,6 @@
     ],
     "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
     "category": "产品动态",
-    "heat": 92,
-    "time": "1 天前"
-  },
-  {
-    "id": 5,
-    "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-    "url": "https://www.qbitai.com/2026/12/520049.html",
-    "source": "量子位",
-    "summary": "连夜换上DeepSeek",
-    "tldr": "连夜换上DeepSeek",
-    "keyPoints": [],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
-    "heat": 90,
-    "time": "1 天前"
-  },
-  {
-    "id": 6,
-    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-    "url": "https://www.qbitai.com/2026/12/520043.html",
-    "source": "量子位",
-    "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-    "tldr": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-    "keyPoints": [
-      "今天慢的，明天就会变快；今天贵的，明天就会变便宜。"
-    ],
-    "worthReading": "本文聚焦开源工具方向，与 AI 行业趋势相关。",
-    "category": "开源工具",
     "heat": 88,
     "time": "1 天前"
   }
