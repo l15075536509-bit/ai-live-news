@@ -1,6 +1,101 @@
 [
   {
     "id": 1,
+    "title": "这年头具身大模型的就业面，属实有点广了啊&#8230;",
+    "url": "https://www.qbitai.com/2026/12/520408.html",
+    "source": "量子位",
+    "summary": "模型能力用于新的行业作业任务",
+    "tldr": "模型能力用于新的行业作业任务",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 98,
+    "time": "21 小时前"
+  },
+  {
+    "id": 2,
+    "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+    "url": "https://www.qbitai.com/2026/12/520409.html",
+    "source": "量子位",
+    "summary": "「我们真是一群弱智。」",
+    "tldr": "「我们真是一群弱智。」",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 96,
+    "time": "21 小时前"
+  },
+  {
+    "id": 3,
+    "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+    "url": "https://www.qbitai.com/2026/12/520392.html",
+    "source": "量子位",
+    "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+    "tldr": "唐诗、宋词、元曲、明清小说、AI短剧。",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 94,
+    "time": "21 小时前"
+  },
+  {
+    "id": 4,
+    "title": "清华三兄弟：Skydive还需要更本质的创新",
+    "url": "https://www.qbitai.com/2026/12/520348.html",
+    "source": "量子位",
+    "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+    "tldr": "时空稀疏视觉大模型XeeAGI，面世了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 92,
+    "time": "22 小时前"
+  },
+  {
+    "id": 5,
+    "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+    "url": "https://www.qbitai.com/2026/12/520322.html",
+    "source": "量子位",
+    "summary": "连10后都进命题组了",
+    "tldr": "连10后都进命题组了",
+    "keyPoints": [],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 90,
+    "time": "23 小时前"
+  },
+  {
+    "id": 6,
+    "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+    "url": "https://www.qbitai.com/2026/12/520317.html",
+    "source": "量子位",
+    "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+    "tldr": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+    "keyPoints": [
+      "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
+    ],
+    "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
+    "category": "行业资本",
+    "heat": 88,
+    "time": "1 天前"
+  },
+  {
+    "id": 7,
+    "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+    "url": "https://www.qbitai.com/2026/12/520306.html",
+    "source": "量子位",
+    "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+    "tldr": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+    "keyPoints": [
+      "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测"
+    ],
+    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
+    "category": "模型发布",
+    "heat": 86,
+    "time": "1 天前"
+  },
+  {
+    "id": 8,
     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
     "url": "https://www.qbitai.com/2026/12/520277.html",
     "source": "量子位",
@@ -9,11 +104,11 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 98,
-    "time": "15 小时前"
+    "heat": 84,
+    "time": "1 天前"
   },
   {
-    "id": 2,
+    "id": 9,
     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
     "url": "https://www.qbitai.com/2026/12/520260.html",
     "source": "量子位",
@@ -22,67 +117,7 @@
     "keyPoints": [],
     "worthReading": "本文聚焦行业资本方向，与 AI 行业趋势相关。",
     "category": "行业资本",
-    "heat": 96,
-    "time": "16 小时前"
-  },
-  {
-    "id": 3,
-    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-    "url": "https://www.qbitai.com/2026/12/520106.html",
-    "source": "量子位",
-    "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-    "tldr": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-    "keyPoints": [
-      "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0"
-    ],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 94,
+    "heat": 82,
     "time": "1 天前"
-  },
-  {
-    "id": 4,
-    "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-    "url": "https://www.qbitai.com/2026/12/520088.html",
-    "source": "量子位",
-    "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-    "tldr": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-    "keyPoints": [
-      "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单"
-    ],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 92,
-    "time": "1 天前"
-  },
-  {
-    "id": 5,
-    "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-    "url": "https://www.qbitai.com/2026/12/520085.html",
-    "source": "量子位",
-    "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-    "tldr": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-    "keyPoints": [
-      "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
-    ],
-    "worthReading": "本文聚焦模型发布方向，与 AI 行业趋势相关。",
-    "category": "模型发布",
-    "heat": 90,
-    "time": "1 天前"
-  },
-  {
-    "id": 6,
-    "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-    "url": "https://www.qbitai.com/2026/12/520070.html",
-    "source": "量子位",
-    "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-    "tldr": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-    "keyPoints": [
-      "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会"
-    ],
-    "worthReading": "本文聚焦产品动态方向，与 AI 行业趋势相关。",
-    "category": "产品动态",
-    "heat": 88,
-    "time": "2 天前"
   }
 ]
